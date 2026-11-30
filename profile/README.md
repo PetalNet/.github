@@ -20,7 +20,7 @@ Personal homelab and self-hosted software ecosystem.
 | Jellyfin | `jellyfin.petalcat.dev` | Media server |
 | Authentik | `auth.petalcat.dev` | SSO / OIDC provider |
 | Uptime Kuma | `kuma.petalcat.dev` | Uptime monitoring |
-| bsky-pds | `bsky.petalcat.dev` | AT Protocol personal data server |
+| tranquil-pds | `pds.petalcat.dev` | AT Protocol personal data server |
 | CollegeMap | `college.petalcat.dev` | Campus map app |
 | OpenWebUI | `webui.petalcat.dev` | Local LLM inference |
 
