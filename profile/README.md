@@ -21,7 +21,7 @@ Personal homelab and self-hosted software ecosystem.
 | Authentik | [auth.petalcat.dev](https://auth.petalcat.dev) | SSO / OIDC provider |
 | Uptime Kuma | [kuma.petalcat.dev](https://kuma.petalcat.dev) | Uptime monitoring |
 | tranquil-pds | [pds.petalcat.dev](https://pds.petalcat.dev) | AT Protocol personal data server |
-| CollegeMap | [college.petalcat.dev](https://college.petalcat.dev) | Campus map app |
+| CollegeMap | [college.petalcat.dev](https://college.petalcat.dev) | Map of where friends are at school, with a break calendar that shows when everyone is free. |
 | OpenWebUI | [webui.petalcat.dev](https://webui.petalcat.dev) | Local LLM inference |
 
 Most projects live in [the monorepo](https://github.com/PetalNet/monorepo), the public PetalNet.
@@ -34,8 +34,8 @@ Most projects live in [the monorepo](https://github.com/PetalNet/monorepo), the 
 | [courier](https://github.com/PetalNet/monorepo/tree/main/apps/courier) | Reliability-first Matrix relay bot, a drop-in successor to matrix-bot |
 | [PetalBoard](https://github.com/PetalNet/monorepo/tree/main/apps/petalboard) | Mobile-friendly event coordination: create an event, share a link, manage signups without guest accounts |
 | [Slide](https://github.com/PetalNet/monorepo/tree/main/apps/slide) | Real-time presentation and audience voting platform |
-| [CollegeMap](https://github.com/PetalNet/monorepo/tree/main/apps/collegemap) | Campus map app |
-| [Clarity](https://github.com/PetalNet/monorepo/tree/main/apps/clarity) | Metasearch frontend for a SearXNG instance ([clarity.petalcat.dev](https://clarity.petalcat.dev)) |
+| [CollegeMap](https://github.com/PetalNet/monorepo/tree/main/apps/collegemap) | Map of where friends are at school, with a break calendar that shows when everyone is free. |
+| [Clarity](https://github.com/PetalNet/monorepo/tree/main/apps/clarity) | SearXNG search frontend with grounded, source-checked AI answers ([clarity.petalcat.dev](https://clarity.petalcat.dev)) |
 | [Relics](https://github.com/PetalNet/monorepo/tree/main/apps/relics) | Collections for physical NFC and QR collectibles, claimed without an account |
 | [Nexus](https://github.com/PetalNet/Nexus) | Unified self-hosted media platform: one interface for Jellyfin, Calibre-Web, RomM, Invidious, and more |
 | [spectral](https://github.com/PetalNet/spectral) | A planetarium for the stellar classification sequence ([spectral.petalcat.dev](https://spectral.petalcat.dev)) |
