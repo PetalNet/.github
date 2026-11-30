@@ -24,8 +24,6 @@ Personal homelab and self-hosted software ecosystem.
 | CollegeMap | [college.petalcat.dev](https://college.petalcat.dev) | Map of where friends are at school, with a break calendar that shows when everyone is free. |
 | OpenWebUI | [webui.petalcat.dev](https://webui.petalcat.dev) | Local LLM inference |
 
-Most projects live in [the monorepo](https://github.com/PetalNet/monorepo), the public PetalNet.
-
 ## Apps
 
 | App | What it is |
