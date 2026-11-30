@@ -44,7 +44,6 @@ Personal homelab and self-hosted software ecosystem.
 | [Slide](https://github.com/PetalNet/monorepo/tree/main/apps/slide) | Real-time presentation and audience voting platform |
 | [CollegeMap](https://github.com/PetalNet/monorepo/tree/main/apps/collegemap) | Campus map app |
 | [Clarity](https://github.com/PetalNet/monorepo/tree/main/apps/clarity) | Custom SearXNG frontend, plus [clarity-mcp](https://github.com/PetalNet/monorepo/tree/main/apps/clarity-mcp) to use it as an MCP web search |
-| [Numbat sheet](https://github.com/PetalNet/monorepo/tree/main/apps/numbat-sheet) | Browser spreadsheet whose cells are Numbat expressions, compiled to WebAssembly |
 | [Relics](https://github.com/PetalNet/monorepo/tree/main/apps/relics) | Collections for physical NFC and QR collectibles, claimed without an account |
 | [GitHub PlantUML](https://github.com/PetalNet/monorepo/tree/main/apps/github-plantuml) | Browser extension that renders PlantUML files and diffs on GitHub |
 | [gh-matrix-notify](https://github.com/PetalNet/monorepo/tree/main/apps/gh-matrix-notify) | Posts GitHub notification summaries into a Matrix room |
